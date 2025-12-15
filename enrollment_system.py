@@ -1,4 +1,4 @@
-print("=== Enrollment System ===")
+print("=== Welcome to the Enrollment System ===")
 
 full_name = input("Enter Full Name:")
 address = input("Enter Address:")
